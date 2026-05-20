@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179189816180",
+    "project_id": "kulture-shop-19abc",
+    "storage_bucket": "kulture-shop-19abc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179189816180:android:f46dd9a9e1fb0eb9f56a21",
+        "android_client_info": {
+          "package_name": "com.example.kulture_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTsMzjYx7_5_uc71jhZp_J5dmEByFd6iQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
